@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+.cabecera {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #bfc5c8;
+    padding: 0 3.5%;
+    background: #b9e1e2;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    display: block;
+    width: 115px;
+    height: 39px;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    gap: 34px;
+    margin: 0 auto;
+}
+
+.menu a,
+.footer-menu a {
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.menu a:hover,
+.footer-menu a:hover {
+    color: #00a5d1;
+}
+
+.iconos {
+    display: flex;
+    gap: 13px;
+}
+
+.iconos a {
+    color: #777;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+main {
+    flex: 1;
+    min-height: 430px;
+}
+
+.bienvenida {
+    max-width: 870px;
+    min-height: 430px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    padding: 28px 0;
+}
+
+.imagen-atleta {
+    width: 58%;
+}
+
+.imagen-atleta img {
+    width: 100%;
+    height: 315px;
+    display: block;
+    object-fit: cover;
+    object-position: center 55%;
+}
+
+.texto-bienvenida {
+    width: 36%;
+}
+
+.texto-bienvenida h1 {
+    margin: 0 0 16px;
+    font-size: 30px;
+    line-height: 1.10;
+}
+
+.texto-bienvenida p {
+    margin: 0 0 16px;
+    color: #7a8185;
+    font-size: 16px;
+    line-height: 1.25;
+}
+
+.botones {
+    display: flex;
+    gap: 12px;
+}
+
+.boton {
+    height: 33px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 26px;
+    border-radius: 4px;
+    color: #111;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.boton-azul {
+    background: #19b7df;
+}
+
+.boton-borde {
+    border: 1px solid #111;
+}
+
+footer {
+    height: 42px;
+    display: flex;
+    align-items: center;
+    padding: 0 3.5%;
+    border-top: 1px solid #bfc5c8;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.footer-logo img {
+    display: block;
+    width: 82px;
+    height: 28px;
+    object-fit: contain;
+}
+
+
+
+.footer-menu {
+    display: flex;
+    gap: 18px;
+    margin-left: auto;
+}
+
+.footer-menu a {
+    font-size: 10px;
+    font-weight: normal;
+
+}
+
+@media (max-width: 900px) {
+    .bienvenida {
+        width: 92%;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecera {
+        height: auto;
+        min-height: 58px;
+        padding: 10px 5%;
+        flex-wrap: wrap;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 8px;
+    }
+
+    .iconos {
+        margin-left: auto;
+    }
+
+    main {
+        min-height: 0;
+    }
+
+    .bienvenida {
+        width: 90%;
+        min-height: 0;
+        display: block;
+        padding: 24px 0 34px;
+    }
+
+    .imagen-atleta,
+    .texto-bienvenida {
+        width: 100%;
+    }
+
+    .imagen-atleta img {
+        height: 300px;
+    }
+
+    .texto-bienvenida {
+        margin-top: 24px;
+    }
+
+    .texto-bienvenida h1 {
+        font-size: 28px;
+    }
+
+    footer {
+        height: auto;
+        min-height: 55px;
+        padding: 12px 5%;
+    }
+
+    .footer-menu {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}

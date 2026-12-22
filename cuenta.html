@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta | 2RUN</title>
+    <link rel="stylesheet" href="styles/cuenta.css">
+</head>
+<body>
+    <header class="cabecera">
+        <a href="landing.html" class="logo" aria-label="2RUN inicio">
+            <img src="img/logo.png" alt="2RUN">
+        </a>
+
+        <nav class="menu">
+            <a href="catalogo.html">Zapatillas</a>
+            <a href="ropa.html">Ropa</a>
+            <a href="ofertas.html">Ofertas</a>
+        </nav>
+
+        <div class="iconos">
+            <a href="#" aria-label="Buscar">⌕</a>
+            <a class="activo" href="cuenta.html" aria-label="Cuenta">♙</a>
+            <a href="carrito.html" aria-label="Carrito">🛒</a>
+        </div>
+    </header>
+
+    <main>
+        <a href="landing.html" class="volver"><span>←</span> Volver</a>
+
+        <div class="contenido-cuenta">
+            <aside class="menu-cuenta">
+                <h1>MI CUENTA</h1>
+                <nav aria-label="Opciones de la cuenta">
+                    <a class="activo" href="#">Datos personales</a>
+                    <a href="#">Mis pedidos</a>
+                    <a href="#">Direcciones</a>
+                    <a href="#">Cerrar sesión</a>
+                </nav>
+            </aside>
+
+            <form class="datos">
+                <div class="fila">
+                    <label>
+                        <span>Nombre</span>
+                        <input type="text" name="nombre" value="">
+                    </label>
+                    <label>
+                        <span>Apellidos</span>
+                        <input type="text" name="apellidos" value="">
+                    </label>
+                </div>
+
+                <label>
+                    <span>Correo electrónico</span>
+                    <input type="email" name="email" value="">
+                </label>
+
+                <label>
+                    <span>Teléfono</span>
+                    <input type="tel" name="telefono" value="">
+                </label>
+
+                <label>
+                    <span>Dirección</span>
+                    <input type="text" name="direccion" value="">
+                </label>
+
+                <button type="button">Guardar cambios</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <a href="landing.html" class="footer-logo" aria-label="2RUN inicio">
+            <img src="img/logo.png" alt="2RUN">
+        </a>
+        <nav class="footer-menu">
+            <a href="#">Ayuda</a>
+            <a href="#">Envíos y devoluciones</a>
+            <a href="#">Privacidad</a>
+        </nav>
+    </footer>
+</body>
+</html>

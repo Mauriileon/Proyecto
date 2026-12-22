@@ -1,0 +1,291 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    background: #fff;
+}
+
+.cabecera {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #bfc5c8;
+    padding: 0 3.5%;
+    background: #b9e1e2;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 115px;
+    height: 39px;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    gap: 34px;
+    margin: 0 auto;
+}
+
+.menu a,
+.footer-menu a {
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.menu a:hover,
+.footer-menu a:hover {
+    color: #00a5d1;
+}
+
+.menu a.activo {
+    border-bottom: 2px solid #111;
+    padding-bottom: 4px;
+}
+
+.iconos {
+    display: flex;
+    gap: 13px;
+}
+
+.iconos a {
+    color: #777;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+main {
+    flex: 1;
+    padding: 18px 3.5% 28px;
+}
+
+.volver {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #777;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.volver span {
+    margin-right: 7px;
+    font-size: 16px;
+}
+
+.producto {
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 58% 42%;
+    column-gap: 62px;
+}
+
+.galeria {
+    min-width: 0;
+}
+
+.imagen-principal {
+    width: 100%;
+    height: 245px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.imagen-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.miniaturas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 38px;
+    margin-top: 22px;
+}
+
+.miniaturas img {
+    width: 100%;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.detalles {
+    padding-top: 22px;
+}
+
+.detalles h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+}
+
+.precio {
+    margin: 0 0 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.etiqueta {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.colores {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.color {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #777;
+    background: #111;
+}
+
+.color-rojo {
+    background: #d71920;
+}
+
+.color-gris {
+    background: #fff;
+}
+
+.tallas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.tallas button {
+    min-width: 38px;
+    height: 36px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    background: #fff;
+    color: #111;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.tallas button:hover {
+    border-color: #111;
+}
+
+.carrito {
+    width: 100%;
+    height: 32px;
+    border: 0;
+    border-radius: 4px;
+    background: #19b7df;
+    color: #111;
+    font: inherit;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.carrito:hover {
+    background: #0ba2c9;
+}
+
+footer {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 3.5%;
+    border-top: 1px solid #bfc5c8;
+}
+
+.footer-logo img {
+    width: 82px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.footer-menu {
+    display: flex;
+    gap: 18px;
+    margin-left: auto;
+}
+
+.footer-menu a {
+    font-size: 10px;
+    font-weight: normal;
+}
+
+@media (max-width: 800px) {
+    .producto {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+    }
+
+    .detalles {
+        padding-top: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecera {
+        height: auto;
+        min-height: 58px;
+        flex-wrap: wrap;
+        padding: 10px 5%;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 8px;
+    }
+
+    .iconos {
+        margin-left: auto;
+    }
+
+    main {
+        padding: 14px 5% 24px;
+    }
+
+    .imagen-principal {
+        height: 260px;
+    }
+
+    .miniaturas {
+        gap: 10px;
+    }
+
+    footer {
+        height: auto;
+        min-height: 55px;
+        padding: 12px 5%;
+    }
+
+    .footer-menu {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}

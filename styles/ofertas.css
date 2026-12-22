@@ -1,0 +1,264 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    background: #fff;
+}
+
+.cabecera {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #bfc5c8;
+    padding: 0 3.5%;
+    background: #b9e1e2;
+}
+
+.logo,
+.footer-logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 115px;
+    height: 39px;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    gap: 34px;
+    margin: 0 auto;
+}
+
+.menu a,
+.footer-menu a {
+    color: #111;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.menu a {
+    font-weight: bold;
+}
+
+.menu a.activo {
+    border-bottom: 2px solid #111;
+    padding-bottom: 4px;
+}
+
+.iconos {
+    display: flex;
+    gap: 13px;
+}
+
+.iconos a {
+    color: #777;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+main {
+    flex: 1;
+    width: 92%;
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 18px 0 40px;
+}
+
+.volver {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #777;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.volver span {
+    margin-right: 7px;
+    font-size: 16px;
+}
+
+.encabezado {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    align-items: end;
+    margin-bottom: 18px;
+}
+
+.encabezado h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+.encabezado p {
+    margin: 0;
+    color: #777;
+    font-size: 11px;
+}
+
+.descuentos {
+    display: flex;
+    flex-direction: column;
+    color: #777;
+    font-size: 9px;
+}
+
+.descuentos strong {
+    margin-bottom: 3px;
+    color: #111;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.imagen {
+    position: relative;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    overflow: hidden;
+}
+
+.imagen img {
+    width: 88%;
+    height: 88%;
+    object-fit: contain;
+}
+
+.rebaja {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    padding: 3px 7px;
+    background: #fff;
+    font-size: 9px;
+}
+
+.favorito {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff;
+    font-size: 16px;
+}
+
+.prenda::before {
+    content: "";
+    position: absolute;
+    width: 105px;
+    height: 100px;
+    border-radius: 12px 12px 4px 4px;
+    background: #f8f8f8;
+}
+
+.sudadera::before {
+    width: 118px;
+    height: 112px;
+    background: #aaa;
+}
+
+.producto .categoria,
+.producto .descripcion {
+    margin: 7px 0 3px;
+    color: #777;
+    font-size: 9px;
+}
+
+.producto h2 {
+    margin: 0;
+    font-size: 12px;
+}
+
+.producto .precio {
+    margin: 7px 0 0;
+    font-size: 12px;
+}
+
+.producto del {
+    margin-left: 5px;
+    color: #777;
+    font-size: 9px;
+}
+
+footer {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 3.5%;
+    border-top: 1px solid #bfc5c8;
+}
+
+.footer-logo img {
+    width: 82px;
+    height: 28px;
+    object-fit: contain;
+}
+
+.footer-menu {
+    display: flex;
+    gap: 18px;
+    margin-left: auto;
+}
+
+.footer-menu a {
+    font-size: 10px;
+}
+
+@media (max-width: 700px) {
+    .cabecera {
+        height: auto;
+        min-height: 58px;
+        flex-wrap: wrap;
+        padding: 10px 5%;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 8px;
+    }
+
+    .iconos {
+        margin-left: auto;
+    }
+
+    .encabezado {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        height: auto;
+        min-height: 55px;
+        padding: 12px 5%;
+    }
+}
